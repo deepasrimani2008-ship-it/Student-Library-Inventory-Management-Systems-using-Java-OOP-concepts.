@@ -1,0 +1,51 @@
+import java.util.ArrayList;
+class Student {
+    private int rollNo;
+    private String name;
+    private String course;
+    private int age;
+    Student() { }   
+    Student(int rollNo, String name, String course, int age) {
+        this.rollNo = rollNo;
+        this.name = name;
+        this.course = course;
+        this.age = age;
+    }
+    public void setRollNo(int rollNo) { this.rollNo = rollNo; }
+    public void setName(String name) { this.name = name; }
+    public void setCourse(String course) { this.course = course; }
+    public void setAge(int age) { this.age = age; }
+    public int getRollNo() { return rollNo; }
+    public String getName() { return name; }
+    public String getCourse() { return course; }
+    public int getAge() { return age; }
+    public void display() {
+        System.out.println("Roll No : " + getRollNo());
+        System.out.println("Name    : " + getName());
+        System.out.println("Course  : " + getCourse());
+        System.out.println("Age     : " + getAge());
+        System.out.println("----------------------");
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Student> students = new ArrayList<>();
+        Student s1 = new Student();
+        s1.setRollNo(1);
+        s1.setName("Alice");
+        s1.setCourse("Java");
+        s1.setAge(20);
+        Student s2 = new Student(2, "Bob", "Python", 21);
+        Student s3 = new Student();
+        s3.setRollNo(3);
+        s3.setName("Charlie");
+        s3.setCourse("C++");
+        s3.setAge(22);
+        students.add(s1);
+        students.add(s2);
+        students.add(s3);
+        System.out.println("Student Records:");
+        for (Student s : students) {
+            s.display();
+        }}}
+

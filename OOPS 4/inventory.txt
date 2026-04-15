@@ -1,0 +1,95 @@
+import java.util.HashMap;
+
+class Product {
+    private int id;
+    private String name;
+    private String category;
+    private String company;
+    private int quantity;
+    private double price;
+
+    public void setId(int id) { this.id = id; }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setCategory(String category) {
+        this.category = category;
+    }
+
+    // ✅ FIXED HERE (removed ')
+    public void setCompany(String company) {
+        this.company = company;
+    }
+
+    public void setQuantity(int quantity) {
+        this.quantity = quantity;
+    }
+
+    public void setPrice(double price) {
+        this.price = price;
+    }
+
+    public int getId() { return id; }
+    public String getName() { return name; }
+    public String getCategory() { return category; }
+    public String getCompany() { return company; }
+    public int getQuantity() { return quantity; }
+    public double getPrice() { return price; }
+
+    public void display() {
+        System.out.println("Product ID   : " + getId());
+        System.out.println("Product Name : " + getName());
+        System.out.println("Category     : " + getCategory());
+        System.out.println("Company      : " + getCompany());
+        System.out.println("Quantity     : " + getQuantity());
+        System.out.println("Price        : " + getPrice());
+        System.out.println("--------------------------");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        HashMap<Integer, Product> inventory = new HashMap<>();
+
+        Product p1 = new Product();
+        Product p2 = new Product();
+        Product p3 = new Product();
+
+        p1.setId(101);
+        p1.setName("Pen");
+        p1.setCategory("Stationery");
+        p1.setCompany("Cello");
+        p1.setQuantity(50);
+        p1.setPrice(10.5);
+
+        p2.setId(102);
+        p2.setName("Book");
+        p2.setCategory("Education");
+        p2.setCompany("Classmate");
+        p2.setQuantity(30);
+        p2.setPrice(45.0);
+
+        p3.setId(103);
+        p3.setName("Pencil");
+        p3.setCategory("Stationery");
+        p3.setCompany("Apsara");
+        p3.setQuantity(100);
+        p3.setPrice(5.0);
+
+        inventory.put(p1.getId(), p1);
+        inventory.put(p2.getId(), p2);
+        inventory.put(p3.getId(), p3);
+
+        if (inventory.get(101) != null) {
+            inventory.get(101).display();
+        }
+        if (inventory.get(102) != null) {
+            inventory.get(102).display();
+        }
+        if (inventory.get(103) != null) {
+            inventory.get(103).display();
+        }
+    }
+}

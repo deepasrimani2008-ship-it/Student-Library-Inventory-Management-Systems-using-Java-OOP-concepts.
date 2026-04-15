@@ -1,0 +1,2 @@
+# Student-Library-Inventory-Management-Systems-using-Java-OOP-concepts.
+This repository contains Student, Library, and Inventory Management Systems using Java OOP concepts. It demonstrates classes, objects, encapsulation, arrays, and collections like ArrayList and HashMap. These console-based projects focus on real-world problem solving, data handling, and user input management in Java for learning and practice.
